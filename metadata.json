@@ -1,0 +1,6 @@
+{
+  "name": "DENZ' Dynamic Island",
+  "description": "Interactive Dynamic Island HUD and live activity studio for Android with real-time media, focus timer, hardware telemetry, and cutout calibration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DENZ\' Dynamic Island</string>
+    <string name="nav_hub">Activities</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_inspector">Gestures</string>
+    <string name="island_idle_label">Capsule Ready</string>
+    <string name="island_tap_hint">Tap to expand • Swipe to cycle</string>
+    <string name="notif_channel_name">Live Capsule Alerts</string>
+    <string name="notif_channel_desc">Mirrors active Dynamic Island focus timers and media sessions</string>
+</resources>
